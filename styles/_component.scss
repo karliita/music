@@ -1,0 +1,47 @@
+%semi-circulo{
+            background-color: $color-font;
+            color: $bg-web;
+            border-radius: 12px;
+            padding: 6px;
+            font-size: 10px;                   
+        }
+%circulo{
+    border-radius: 50%;
+    width: 10%;
+} 
+
+%fonto_btn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+  background: #516254d9; /* transparente */
+  border-radius: $radius;
+  color: $color-font;
+}
+
+%fonto_btn_alert{
+  width: 12%;
+  background: #516254d9; 
+  border-radius: $radius;
+  color: $color-font;
+}
+
+%imagen{
+    width: 10%;
+}
+
+%font_inactive{
+    font-size: small;
+    color: $color_inactive;
+}
+
+%fonto_btn_sig{
+    background: $bg-web;
+    border: 1px solid $color-font;
+    border-radius: 32px;
+    padding: 7px;
+    color: #ffffff;
+    font-weight: $font-weight;
+}

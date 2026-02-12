@@ -1,0 +1,332 @@
+footer, main {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 10px;
+}
+
+main .column_3 .album {
+  display: flex;
+  flex-direction: column;
+}
+
+main .column_3 .disco_cancion .item_disco_cancion_2, main .column_1 .list-artista div, main .column_1 .biblioteca .item_biblioteca_1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+footer .reproducir, main .column_1 section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+footer .mas_controls, main .column_1 .list-artista .cancion_active, main .column_1 .buscar .item_buscar_2, main .column_1 .buscar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+main .column_3 .informacion_artista, main .column_3 .disco_cancion, main .column_3 .disco .item_disco, main .column_2 .cancion .item_cancion_2 .favorite, main .column_2 .artista_foto {
+  display: flex;
+  justify-content: space-between;
+}
+
+main .column_2 .cancion .item_cancion_2, main .column_2 .cancion .item_cancion_1 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+main .column_1 .biblioteca .item_biblioteca_2 {
+  display: flex;
+  justify-content: end;
+  gap: 10px;
+}
+
+main .column_1 .biblioteca {
+  display: grid;
+  justify-content: center;
+}
+
+main .column_1 .inicio div {
+  display: flex;
+  flex-direction: row;
+  align-self: start;
+  gap: 10px;
+}
+
+@media (hover: hover) {
+  span:hover {
+    cursor: pointer;
+  }
+}
+body {
+  background-color: #000000;
+  font-family: "Noto Sans", sans-serif;
+  color: #ffffff;
+}
+
+img {
+  box-sizing: border-box;
+  width: 10%;
+}
+
+main .column_1 {
+  background-color: #232323;
+  padding: 1%;
+}
+main .column_1 section {
+  margin-bottom: 2%;
+  margin-top: 2%;
+}
+main .column_1 .inicio {
+  display: flex;
+  flex-direction: column;
+}
+main .column_1 .inicio img {
+  width: 35%;
+}
+main .column_1 .biblioteca {
+  grid-template-columns: 2fr 1fr;
+}
+main .column_1 .biblioteca .item_biblioteca_1 img {
+  width: 11%;
+}
+main .column_1 .biblioteca .item_biblioteca_2 img {
+  width: 20%;
+}
+main .column_1 .buscar .item_buscar_2 img {
+  width: 14%;
+}
+main .column_1 .list-artista {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-content: start;
+  align-items: start;
+}
+main .column_1 .list-artista .cancion_active {
+  color: #00ff2f;
+}
+main .column_1 .list-artista .cancion_active .volume {
+  padding: 10px;
+}
+@media (min-width: 1rem) and (max-width: 63.99rem) {
+  main {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr;
+  }
+}
+@media screen and (min-width: 64rem) and (max-width: 80rem) {
+  main {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr 2fr;
+  }
+}
+main .column_2 .artista_foto {
+  min-height: 40vh;
+  background: url("../img/album_10.jpg") center/cover no-repeat;
+  flex-direction: column;
+  color: #ffffff;
+}
+main .column_2 .artista_foto .navegacion {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  align-items: center;
+  justify-content: space-between;
+}
+main .column_2 .artista_foto .navegacion .item_navegacion_1 img {
+  width: 7%;
+}
+main .column_2 .artista_foto .navegacion .item_navegacion_2 {
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+}
+main .column_2 .artista_oyentes {
+  margin-bottom: 2%;
+}
+main .column_2 .artista_oyentes img {
+  width: 3%;
+}
+main .column_2 .artista_oyentes p {
+  font-size: 79px;
+  font-weight: 800;
+  padding: 0;
+  margin: auto;
+  color: #ffffff;
+}
+main .column_2 .siguiendo .siguiendo_control {
+  gap: 20px;
+  display: flex;
+  align-items: center;
+  margin: 2%;
+}
+main .column_2 .siguiendo img {
+  width: 5%;
+}
+main .column_2 .populares {
+  font-weight: 900;
+  color: #ffffff;
+}
+main .column_2 .cancion {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  min-height: 6vh;
+  gap: 10px;
+  margin-right: 3%;
+}
+main .column_2 .cancion .active {
+  color: #00ff2f;
+}
+main .column_2 .cancion .item_cancion_1 {
+  gap: 10px;
+}
+main .column_2 .cancion .item_cancion_2 {
+  color: #a6a6a6;
+  gap: 100px;
+}
+main .column_2 .cancion .item_cancion_2 .favorite {
+  margin-left: -11%;
+  gap: 10px;
+}
+main .column_2 .cancion .item_cancion_2 .favorite img {
+  width: 50%;
+}
+main .column_3 .disco .item_disco {
+  font-weight: 800;
+  margin: 3%;
+}
+main .column_3 .disco .item_disco img {
+  width: 5%;
+}
+main .column_3 .disco .item_disco_2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main .column_3 .disco .item_disco_2 img {
+  width: 73%;
+}
+main .column_3 .disco_cancion .item_disco_cancion_1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+main .column_3 .disco_cancion .item_disco_cancion_1 :first-child {
+  font-weight: 800;
+  font-size: 25px;
+}
+main .column_3 .disco_cancion .item_disco_cancion_2 {
+  justify-content: center;
+}
+main .column_3 .disco_cancion .item_disco_cancion_2 img {
+  width: 30%;
+}
+main .column_3 .informacion_artista {
+  min-height: 25vh;
+  background: url("../img/album_7.png") center/cover no-repeat;
+  flex-direction: column;
+  border-radius: 16px;
+  font-weight: 800;
+}
+main .column_3 .album {
+  background-color: #242424;
+  padding: 2%;
+}
+main .column_3 .album span {
+  font-weight: 600;
+}
+main .column_3 .album .item_album {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  align-items: center;
+}
+hr {
+  border: none;
+  height: 5px;
+  background: #000000;
+  margin: 16px 0;
+  padding: 0;
+  width: 100%;
+}
+
+footer .reproducir {
+  justify-content: start;
+  gap: 40px;
+}
+footer .reproducir :first-child {
+  color: #ffffff;
+}
+footer .reproducir :last-child {
+  width: 5%;
+}
+footer .reproductor {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+footer .reproductor .control img {
+  width: 15%;
+}
+footer .reproductor .time .active {
+  color: #ffffff;
+}
+footer .mas_controls {
+  justify-content: space-around;
+}
+footer .mas_controls img {
+  width: 7%;
+}
+
+main .column_1 .artista {
+  background-color: #ffffff;
+  color: #000000;
+  border-radius: 12px;
+  padding: 6px;
+  font-size: 10px;
+}
+
+main .column_1 .list-artista div img {
+  border-radius: 50%;
+  width: 10%;
+}
+
+main .column_2 .artista_foto .navegacion .item_navegacion_2 .instalar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+  background: rgba(81, 98, 84, 0.8509803922); /* transparente */
+  border-radius: 16px;
+  color: #ffffff;
+}
+
+main .column_2 .artista_foto .navegacion .item_navegacion_2 .alert {
+  width: 12%;
+  background: rgba(81, 98, 84, 0.8509803922);
+  border-radius: 16px;
+  color: #ffffff;
+}
+
+main .column_2 p, main .column_3 .disco_cancion .item_disco_cancion_1 :last-child, main .column_3 .album .item_album, main .column_3 .album :last-child, footer .reproducir .item_reproducir, footer .reproductor .time {
+  font-size: small;
+  color: #a6a6a6;
+}
+
+main .column_2 .siguiendo button, main .column_3 .album .item_album button {
+  background: #000000;
+  border: 1px solid #ffffff;
+  border-radius: 32px;
+  padding: 7px;
+  color: #ffffff;
+  font-weight: 800;
+}/*# sourceMappingURL=main.css.map */

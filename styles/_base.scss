@@ -1,0 +1,97 @@
+$bg-web:#000000;
+$bg-secciones:#232323;
+$font-family: "Noto Sans", sans-serif;
+$color-font: #ffffff;
+$color_active:#00ff2f;
+$color_inactive: #a6a6a6;
+$margin-bottom: 2%;
+$font-weight: 800;
+$gap:10px;
+$radius: 16px;
+
+%estructura {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: $gap;
+}
+
+%column_1{
+    display: flex;
+    flex-direction: column;
+}
+
+%flex_center{
+    display: flex;
+    align-items: center;
+    gap: $gap;
+}
+%flex_center_column{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: $gap;
+}
+
+%flex_between_center{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+%flex_between{
+    display: flex;
+    justify-content: space-between;
+}
+%flex_start{
+      display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+%flex_end{
+     display: flex;
+     justify-content: end;
+     gap: $gap;
+}
+%grid_center{
+    display: grid;
+    justify-content: center;
+}
+%flex_row_start{
+       display: flex;
+            flex-direction: row;
+            align-self: start;
+            gap: $gap;
+}
+
+@mixin estructura_phone {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr;
+}
+@mixin estructura_laptop {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr 2fr;
+}
+@mixin phone {
+    @media (min-width: 1rem) and (max-width: 63.99rem) {
+        @content;
+    }
+}
+@mixin laptop {
+    @media screen and (min-width: 64rem) and (max-width: 80rem) {
+        @content;
+    }
+}
+
+@media (hover: hover){
+    span:hover{
+        cursor: pointer;
+    }
+}
+@function url_img($nombre_img){
+    $enlace: "../img/"+$nombre_img;
+    @return $enlace;
+}
+

@@ -1,0 +1,319 @@
+body{
+    background-color: $bg-web;
+    font-family: $font-family;
+    color: $color-font;
+}
+
+img{
+    box-sizing: border-box;
+    width: 10%;
+}
+
+main{
+    @extend %estructura;
+   
+
+    & .column_1{
+        background-color: $bg-secciones;
+        padding: 1%;
+        section{
+            @extend %flex_center_column;
+            margin-bottom: $margin-bottom;
+            margin-top: $margin-bottom;
+        }  
+       & .inicio {
+          display: flex;
+          flex-direction: column;
+          div{
+             @extend %flex_row_start;     
+          }
+          img{
+            width: 35%;
+          }
+
+        }
+        
+        & .artista{
+            @extend %semi-circulo;
+        }
+        & .biblioteca{
+            @extend %grid_center;
+            grid-template-columns: 2fr 1fr;
+            & .item_biblioteca_1{
+                @extend %flex_center;
+             img{
+                    width: 11%;
+                }
+            }
+            & .item_biblioteca_2{
+               @extend %flex_end;
+                img{
+                    width: 20%;
+                }
+            }
+        }
+        & .buscar{
+            @extend %flex_between_center;
+            & .item_buscar_2{
+            @extend %flex_between_center;
+                img{
+                    width: 14%;
+                }
+            }
+        }
+        & .list-artista{
+            display: grid;
+            grid-template-columns: 1fr;
+            justify-content: start;
+            align-items: start;
+            div{
+                @extend %flex_center;
+                img{
+                    @extend %circulo;
+                }
+            }
+            & .cancion_active{
+                color: $color_active;
+                @extend %flex_between_center;
+                & .volume{
+                    padding: 10px;
+                }
+            }
+        }
+    }
+
+    @include phone{
+        // background-color: #c93c3c;
+        @include estructura_phone;
+    }
+    @include laptop{
+        // background-color: #e0e0e0;
+        @include estructura_laptop;
+    }
+   & .column_2{
+    & .artista_foto{
+        min-height: 40vh;
+         background: url(url_img("album_10.jpg")) center / cover no-repeat;
+
+        @extend %flex_between;
+        flex-direction: column;
+        color: $color-font;
+        & .navegacion{
+         display: grid;
+         grid-template-columns: 2fr 1fr;
+         align-items: center;
+         justify-content: space-between;
+         & .item_navegacion_1{
+            img {
+                width: 7%;
+            }
+         }
+          & .item_navegacion_2{
+            
+            display: flex;
+            justify-content:space-around;
+            gap: 10px;
+            & .instalar{
+                @extend %fonto_btn;
+            }
+            & .alert{
+                @extend %fonto_btn_alert;
+            }
+
+          }
+        //  justify-items: center;
+        }
+    }
+    & .artista_oyentes{
+   
+        margin-bottom: 2%;
+        img {
+            width: 3%;
+        }
+        p{
+            font-size: 79px;
+            font-weight: $font-weight;
+            padding: 0;
+            margin: auto;
+            color: $color-font;
+        }
+    }
+    & .siguiendo{
+        & .siguiendo_control{
+            gap: 20px;
+            display: flex;
+            align-items: center;
+            margin: 2%;
+        }
+        img{
+            width: 5%;
+        }
+        button{
+            @extend %fonto_btn_sig;
+        }
+    }
+    & .populares{
+        font-weight: 900;
+        color: $color-font;
+    }
+    & .cancion{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        min-height: 6vh;
+        gap: $gap;
+        margin-right: 3%;
+
+
+            & .active{
+                color: $color-active;
+            }
+            & .item_cancion_1{
+               @extend %flex_start;
+                gap: $gap;
+            }
+            & .item_cancion_2{
+                @extend %flex_start;
+                color: $color_inactive;
+                gap: 100px;
+                & .favorite{
+                @extend %flex_between;
+                    margin-left: -11%;
+                    gap: $gap;
+                    img{
+                        width: 50%;
+                    }
+              }
+            }
+        }
+        p{
+            @extend %font_inactive;
+        }
+   }
+   & .column_3{
+    & .disco{
+       
+        & .item_disco{
+            @extend %flex_between;
+            font-weight:  $font-weight;
+            margin: 3%;
+            img{
+                width: 5%;
+            }
+        }
+        & .item_disco_2{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            img{
+                width: 73%;
+            }
+
+        }
+    }
+    & .disco_cancion{
+       @extend %flex_between;
+       & .item_disco_cancion_1{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        & :first-child{
+            font-weight: $font-weight;
+            font-size: 25px;
+        }
+        & :last-child{
+            @extend %font_inactive;
+        }
+       }
+        & .item_disco_cancion_2{
+            @extend %flex_center;
+            justify-content: center;
+            img{
+                width: 30%;
+            }
+        }
+    }
+    & .informacion_artista{
+        min-height: 25vh;
+        background: url(url_img("album_7.png")) center / cover no-repeat;
+        @extend %flex_between;
+        flex-direction: column;
+        border-radius: $radius;
+        font-weight: $font-weight;
+    }
+    & .album{
+       @extend %column_1;
+        background-color:#242424;
+        padding: 2%;
+        span{
+            font-weight: 600;
+        }
+        & .item_album{
+           display: grid;
+           grid-template-columns: 2fr 1fr;
+           @extend %font_inactive;
+           align-items: center;
+           button{
+            @extend %fonto_btn_sig;
+           }
+        }
+        & :last-child{
+            @extend %font_inactive;
+        }
+    }
+   }    
+
+}
+
+hr{
+  border: none;
+  height: 5px;
+  background: $bg-web;
+  margin: 16px 0;
+  padding: 0;
+  width: 100%;
+}
+footer{
+    @extend %estructura;
+    & .reproducir{
+        @extend %flex_center_column;
+        justify-content:start;
+        gap: 40px;
+        & .item_reproducir{
+            @extend %font_inactive;
+        }
+        & :first-child{
+            color: $color-font;
+
+        }
+        & :last-child{
+            width: 5%;
+        }
+    }
+    & .reproductor{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        & .control{
+            img{
+                width: 15%;
+            }
+
+        }
+        & .time{
+            @extend %font_inactive;
+            & .active{
+                color: $color-font;
+            }
+        }
+    }
+    & .mas_controls{
+        @extend %flex_between_center;
+        justify-content: space-around;
+        img{
+            width: 7%;
+        }
+    }
+}
